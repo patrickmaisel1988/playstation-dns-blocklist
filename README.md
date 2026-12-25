@@ -14,7 +14,7 @@ Die kompakte Liste sperrt alle Sony-Adressen aus `ps4.txt` und `ps5.txt`. Nicht 
 
 - Allgemeine Sony-Adressen: aus der PS4-Liste übernommen, ohne reine PS4-Adressen, `ribob01.net` und `a192.d.akamai.net`.
 - Firmware-Server `*.ps5.update.playstation.net`: teils in [dieser Liste](https://gist.github.com/Goon3r/b8f0aed8a6a8ef00376f3cce70b1f70e) genannt, die übrigen Regionen nach dem Muster der PS4-Liste ergänzt.
-- Fünf weitere Adressen unter `dl.playstation.net`: aus [djdarien/ps4updateblock](https://github.com/djdarien/ps4updateblock). Die Listendatei ist mit PS4 überschrieben, laut README gilt sie für PS4 und PS5.
 - Spiel-Updates: `sgst.prod.dl.playstation.net` und `gs2.ww.prod.dl.playstation.net`, aus derselben Liste.
+- Fünf weitere Adressen unter `dl.playstation.net`: aus [djdarien/ps4updateblock](https://github.com/djdarien/ps4updateblock). Die Listendatei ist mit PS4 überschrieben, laut README gilt sie für PS4 und PS5.
 
 Keine offizielle Liste von Sony und keine Garantie auf Vollständigkeit. Automatische Updates zusätzlich in der Konsole abschalten.
