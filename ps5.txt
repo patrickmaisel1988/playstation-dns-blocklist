@@ -1,6 +1,8 @@
 a01.cdn.update.playstation.org.edgesuite.net
 account.sonyentertainmentnetwork.com
 al02.cdn.update.playstation.net
+apollo.dl.playstation.net
+apollo2.dl.playstation.net
 asm.np.community.playstation.net
 auth.api.sonyentertainmentnetwork.com
 auth.np.ac.playstation.net
@@ -53,8 +55,11 @@ hsa01.ps5.update.playstation.net
 htw01.ps5.update.playstation.net
 huk01.ps5.update.playstation.net
 hus01.ps5.update.playstation.net
+nsx.sec.np.dl.playstation.net
+oqesn.np.dl.playstation.net
 playstation.sony.akadns.net
 post.net.playstation.net
+psn-rsc.prod.dl.playstation.net
 rnps-crl.dl.playstation.net
 session.api.playstation.com
 sf.api.np.km.playstation.net

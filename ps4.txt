@@ -4,6 +4,8 @@ account.sonyentertainmentnetwork.com
 al02.cdn.update.playstation.net
 api-p014.ribob01.net
 apicdn-p014.ribob01.net
+apollo.dl.playstation.net
+apollo2.dl.playstation.net
 artcdnsecure.ribob01.net
 asm.np.community.playstation.net
 auth.api.sonyentertainmentnetwork.com
@@ -57,6 +59,8 @@ hsa01.ps4.update.playstation.net
 htw01.ps4.update.playstation.net
 huk01.ps4.update.playstation.net
 hus01.ps4.update.playstation.net
+nsx.sec.np.dl.playstation.net
+oqesn.np.dl.playstation.net
 playstation.sony.akadns.net
 post.net.playstation.net
 ps4-eb.ww.np.dl.playstation.net
@@ -65,6 +69,7 @@ ps4.updptl.sp-int.community.playstation.net
 ps4updptl.eu.np.community.playstation.net
 ps4updptl.jp.sp-int.community.playstation.net
 ps4updptl.uk.np.community.playstation.net
+psn-rsc.prod.dl.playstation.net
 rnps-crl.dl.playstation.net
 sf.api.np.km.playstation.net
 session.api.playstation.com
