@@ -17,5 +17,7 @@ Die kompakte Liste sperrt alle Sony-Adressen aus `ps4.txt` und `ps5.txt`. Nicht 
 - Spiel-Updates: `sgst.prod.dl.playstation.net` und `gs2.ww.prod.dl.playstation.net`, aus derselben Liste.
 - Fünf weitere Adressen unter `dl.playstation.net`: aus [djdarien/ps4updateblock](https://github.com/djdarien/ps4updateblock). Die Listendatei ist mit PS4 überschrieben, laut README gilt sie für PS4 und PS5.
 - 20 weitere allgemeine Sony-Adressen: aus den PS4-Listen von [SpasilliumNexus](https://github.com/SpasilliumNexus/ps4-9.00-psn-pihole-blocklist) und [upal212](https://github.com/upal212/adguard-ps4-usersguide) übernommen, für PS5 nicht eigens belegt.
+- 102 PS5-Adressen für Funktions-Updates, Spielinhalte, Telemetrie und PSN: aus [Yelodress/understanding-ps5-domains](https://github.com/Yelodress/understanding-ps5-domains). Die Zwecke sind dort überwiegend aus den Namen abgeleitet.
+- `telemetry-cii.api.playstation.com`: aus der [Game Console Adblock List](https://github.com/DandelionSprout/adfilt/blob/master/GameConsoleAdblockList.txt) von DandelionSprout.
 
 Keine offizielle Liste von Sony und keine Garantie auf Vollständigkeit. Automatische Updates zusätzlich in der Konsole abschalten.
