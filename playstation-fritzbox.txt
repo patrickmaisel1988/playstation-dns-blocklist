@@ -5,3 +5,6 @@ np.playstation.com
 store.playstation.com
 playstation.sony.akadns.net
 playstation.org.edgesuite.net
+cc.prod.gaikai.com
+psnow.playstation.com
+secure.cdn.us.playstation.com
