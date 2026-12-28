@@ -9,3 +9,7 @@ cc.prod.gaikai.com
 psnow.playstation.com
 secure.cdn.us.playstation.com
 smetrics.aem.playstation.com
+ca.account.sony.com
+cfss.dunbar.scea.com
+metrics.aem.playstation.com
+zeke.scea.com
